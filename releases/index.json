@@ -83,5 +83,10 @@
     "version": "1.2.0.3",
     "date": "2024-06-14T21:20:14Z",
     "hash": "9e3f90b52802157f1a78b7d4fb01451f2bad1c62"
+  },
+  "little-starter": {
+    "hash": "84e6706f3efb0e2d7cd8b901784416f4f59d97dd",
+    "date": "2024-09-22T12:35:16Z",
+    "version": "0.7.2.5"
   }
 }
