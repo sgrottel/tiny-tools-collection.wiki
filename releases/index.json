@@ -88,5 +88,10 @@
     "hash": "2e0c8097d69fcdff5028e9f8e98faaa360f3c073",
     "date": "2025-02-25T06:30:52Z",
     "version": "0.7.2.19"
+  },
+  "FileBookmark": {
+    "date": "2025-04-22T09:33:47Z",
+    "hash": "17ebe607f478bfb1461f5ba090cdae01ddb194bd",
+    "version": "2.1.1.4"
   }
 }
