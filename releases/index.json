@@ -15,14 +15,14 @@
     "hash": "4fcb15307ef7c01d42fe8609e1e4a9192bf55cb2"
   },
   "FolderSummary": {
-    "version": "0.2.0.14",
-    "date": "2025-07-22T05:51:30Z",
-    "hash": "45a45ecd772b3f2e58e3b2c7c6af73b00c8fca2d"
+    "version": "0.2.0.66",
+    "date": "2026-11-17T09:46:51Z",
+    "hash": "748f81ef24356977bab62730701d3a5fd0704ccd"
   },
   "GlobalHotKeys": {
-    "version": "1.4.0.36",
-    "date": "2026-03-27T07:20:35Z",
-    "hash": "899de529e0a0dede41fc9a7029fca6501bf9050e"
+    "version": "1.5.1.48",
+    "date": "2026-12-06T07:17:20Z",
+    "hash": "a11daeadd7c98baba5ae6b88342cab7faeb9d67f"
   },
   "HWndToFront": {
     "version": "1.2.0.7",
@@ -35,14 +35,14 @@
     "hash": "645e3caea30ddb2ab71f5c4ece3e98132162b083"
   },
   "LocalHtmlInterop": {
-    "version": "2.0.2.55",
-    "date": "2025-07-08T05:51:41Z",
-    "hash": "af57e98e019b48efc2714543b721c476b0c17fc0"
+    "version": "2.0.2.130",
+    "date": "2026-11-17T09:45:52Z",
+    "hash": "18f1e539ce86b91b4f14573c9e4f287eefb17724"
   },
   "LoginWhen": {
-    "version": "1.1.1.35",
-    "date": "2025-07-06T07:15:41Z",
-    "hash": "22b5f638f588607487da0a6545a9506aaec352b9"
+    "version": "2.1.1.143",
+    "date": "2026-12-06T07:44:49Z",
+    "hash": "a143b5a093a183b56495557bfa94d5242bc4e262"
   },
   "poltermouse": {
     "version": "0.0.0.3",
@@ -50,9 +50,9 @@
     "hash": "fb8501d9b95ab0f7b323ebf0ca89885c5abd0a8b"
   },
   "Redate": {
-    "version": "1.4.0.55",
-    "hash": "62ec763fac20aada44a0493058a986352ce90a04",
-    "date": "2026-08-25T14:08:37Z"
+    "version": "1.4.0.57",
+    "hash": "1722fe468bb11618e35b6f529ac7b06c991aafaa",
+    "date": "2026-11-17T09:47:33Z"
   },
   "scfeu": {
     "version": "1.0.4.3",
