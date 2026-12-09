@@ -35,9 +35,9 @@
     "hash": "645e3caea30ddb2ab71f5c4ece3e98132162b083"
   },
   "LocalHtmlInterop": {
-    "version": "2.0.2.130",
-    "date": "2026-11-17T09:45:52Z",
-    "hash": "18f1e539ce86b91b4f14573c9e4f287eefb17724"
+    "version": "2.0.2.132",
+    "date": "2026-12-08T06:09:35Z",
+    "hash": "d64819e796f52bf3b9f7383f8e8d59a25071fe81"
   },
   "LoginWhen": {
     "version": "2.1.1.143",
@@ -65,9 +65,9 @@
     "hash": "fb8501d9b95ab0f7b323ebf0ca89885c5abd0a8b"
   },
   "StartPwsh": {
-    "version": "0.1.0.7",
-    "date": "2025-03-18T10:38:25Z",
-    "hash": "d6b060bc57ed81f1bcd417543f06927d6931d70e"
+    "version": "2.0.0.25",
+    "date": "2026-12-09T12:46:57Z",
+    "hash": "2e0ef9553816e498ee5c8b318f3e64c9b34823c4"
   },
   "TestConApp": {
     "version": "1.1.0.4",
@@ -85,9 +85,9 @@
     "hash": "9e3f90b52802157f1a78b7d4fb01451f2bad1c62"
   },
   "little-starter": {
-    "hash": "0eb93f8679e6652ad9b1d9eb3f01b97b1d2388db",
-    "date": "2025-06-29T07:45:53Z",
-    "version": "0.7.2.22"
+    "hash": "3a3a4515eaa8a2656af200c43e80b5b41deaecab",
+    "date": "2026-12-08T06:08:24Z",
+    "version": "0.7.2.54"
   },
   "FileBookmark": {
     "date": "2025-04-22T09:33:47Z",
